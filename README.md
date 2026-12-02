@@ -105,7 +105,7 @@ Quality Assurance Analyst with 3+ years in software quality, from intern to QA o
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="36" alt="Supabase" title="Supabase" />&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="36" alt="Firebase" title="Firebase" />&nbsp;
-<img src="https://img.shields.io/badge/OneSignal-E54B4D?style=flat-square" height="24" alt="OneSignal" />
+<img src="https://github.com/OneSignal.png" height="36" alt="OneSignal" title="OneSignal" />
 
 **Unit testing**<br />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="36" alt="Jest" title="Jest" />&nbsp;
@@ -123,8 +123,8 @@ Quality Assurance Analyst with 3+ years in software quality, from intern to QA o
 
 **Mobile testing**<br />
 <img src="https://cdn.simpleicons.org/appium" height="36" alt="Appium" title="Appium" />&nbsp;
-<img src="https://img.shields.io/badge/Detox-20232A?style=flat-square" height="24" alt="Detox" />&nbsp;
-<img src="https://img.shields.io/badge/Maestro-20232A?style=flat-square" height="24" alt="Maestro" />
+<img src="https://raw.githubusercontent.com/wix/Detox/master/website/static/img/logo.png" height="36" alt="Detox" title="Detox" />&nbsp;
+<img src="https://raw.githubusercontent.com/mobile-dev-inc/maestro/main/.idea/icon.svg" height="36" alt="Maestro" title="Maestro" />
 
 **API & performance testing**<br />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="36" alt="Postman" title="Postman" />&nbsp;
