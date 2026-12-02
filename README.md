@@ -1,90 +1,110 @@
+<h1 align="center">Hi, I'm Vitor da Silva 👋</h1>
+<p align="center"><b>Quality Assurance Analyst</b> · Brazil 🇧🇷</p>
+<p align="center"><i>From test to delivery.</i></p>
+
+<div align="center">
+  <a href="https://vitorsilva-dev.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/vitorfdasilva/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vitoraugustovitor8@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</div>
+
+## About me
+
+Quality Assurance Analyst with 3+ years in software quality. I automate tests, build CI/CD pipelines and ship code to production safely. I like turning manual processes into pipelines that run on their own.
+
+- 💼 **QA Analyst at TOTVS**: QA owner for a product team, from requirements refinement to validation, regression and release follow-up
+- 🧪 **358 automated test cases** built from scratch with Playwright and Cypress
+- 🚀 **Deploy time cut by 92%**, from 3 hours to 15 minutes, with tag-based CI/CD pipelines for dev, staging and production
+- 🐞 **1,000+ bugs, errors and improvements** reported and tracked
+- 🎓 Degree in Systems Analysis and Development (UNIMAR), now doing a postgraduate degree in Software Engineering with Java and AI (UNIPDS)
+
+<details>
+<summary><b>Experience</b></summary>
+
+| When | Role | Company |
+|---|---|---|
+| Feb 2026 – Present | QA Analyst | TOTVS |
+| Sep 2024 – Feb 2026 | QA Analyst | Stone |
+| Aug 2023 – Sep 2024 | QA Intern | Stone |
+| Mar 2023 – Sep 2024 | Android Release Intern | Stone |
+
+</details>
+
 ## Tech stack
 
-**Languages**
+**Languages**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="JavaScript" title="JavaScript" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" title="TypeScript" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" title="Java" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" title="Python" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" height="36" alt="Ruby" title="Ruby" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="36" alt="Shell Script" title="Shell Script" />
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+**Web**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React" title="React" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="36" alt="Next.js" title="Next.js" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" title="Node.js" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="36" alt="Vite" title="Vite" />
 
-**Web**
+**UI & state**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;
+<img src="https://cdn.simpleicons.org/shadcnui" height="36" alt="shadcn/ui" title="shadcn/ui" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="36" alt="Storybook" title="Storybook" />&nbsp;
+<img src="https://cdn.simpleicons.org/framer" height="36" alt="Motion" title="Motion" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="36" alt="Redux" title="Redux" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="Context API" title="Context API" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/zustand/zustand-original.svg" height="36" alt="Zustand" title="Zustand" />
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+**DevOps**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" title="Git" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="36" alt="GitHub Actions" title="GitHub Actions" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="36" alt="GitLab CI" title="GitLab CI" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" height="36" alt="Azure DevOps" title="Azure DevOps" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" alt="Docker" title="Docker" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="36" alt="Argo CD" title="Argo CD" />
 
-**UI & state**
+**Cloud & infra**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="36" alt="AWS (EC2, RDS and Aurora)" title="AWS (EC2, RDS and Aurora)" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="36" alt="Google Cloud" title="Google Cloud" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="36" alt="Redis" title="Redis" />
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
-![Motion](https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Context API](https://img.shields.io/badge/Context_API-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
+**Observability**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="36" alt="Grafana" title="Grafana" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sentry/sentry-original.svg" height="36" alt="Sentry" title="Sentry" />
 
-**DevOps**
+**Data & services**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="36" alt="Supabase" title="Supabase" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="36" alt="Firebase" title="Firebase" />&nbsp;
+<img src="https://img.shields.io/badge/OneSignal-E54B4D?style=flat-square" height="24" alt="OneSignal" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+**Unit testing**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="36" alt="Jest" title="Jest" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" height="36" alt="Vitest" title="Vitest" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mocha/mocha-original.svg" height="36" alt="Mocha" title="Mocha" />&nbsp;
+<img src="https://cdn.simpleicons.org/chai" height="36" alt="Chai" title="Chai" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rspec/rspec-original.svg" height="36" alt="RSpec" title="RSpec" />
 
-**Cloud & infra**
+**E2E web testing**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" height="36" alt="Playwright" title="Playwright" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg" height="36" alt="Cypress" title="Cypress" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="36" alt="Selenium" title="Selenium" />&nbsp;
+<img src="https://cdn.simpleicons.org/webdriverio" height="36" alt="WebdriverIO" title="WebdriverIO" />&nbsp;
+<img src="https://cdn.simpleicons.org/robotframework" height="36" alt="Robot Framework" title="Robot Framework" />
 
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
-![AWS RDS and Aurora](https://img.shields.io/badge/AWS_RDS_and_Aurora-527FFF?style=flat-square&logo=amazonrds&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+**Mobile testing**<br />
+<img src="https://cdn.simpleicons.org/appium" height="36" alt="Appium" title="Appium" />&nbsp;
+<img src="https://img.shields.io/badge/Detox-20232A?style=flat-square" height="24" alt="Detox" />&nbsp;
+<img src="https://img.shields.io/badge/Maestro-20232A?style=flat-square" height="24" alt="Maestro" />
 
-**Observability**
+**API & performance testing**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="36" alt="Postman" title="Postman" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="36" alt="Swagger" title="Swagger" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/insomnia/insomnia-original.svg" height="36" alt="Insomnia" title="Insomnia" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/k6/k6-original.svg" height="36" alt="k6" title="k6" />&nbsp;
+<img src="https://img.shields.io/badge/Newman-FF6C37?style=flat-square" height="24" alt="Newman" />
 
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
-
-**Data & services**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![OneSignal](https://img.shields.io/badge/OneSignal-E54B4D?style=flat-square)
-
-**Unit testing**
-
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Mocha/Chai](https://img.shields.io/badge/Mocha%2FChai-8D6748?style=flat-square&logo=mocha&logoColor=white)
-![RSpec](https://img.shields.io/badge/RSpec-CC342D?style=flat-square)
-
-**E2E web testing**
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=flat-square&logo=webdriverio&logoColor=white)
-![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=flat-square&logo=robotframework&logoColor=white)
-
-**Mobile testing**
-
-![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white)
-![Detox](https://img.shields.io/badge/Detox-20232A?style=flat-square)
-![Maestro](https://img.shields.io/badge/Maestro-20232A?style=flat-square)
-
-**API & performance testing**
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Newman](https://img.shields.io/badge/Newman-FF6C37?style=flat-square)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=flat-square&logo=insomnia&logoColor=white)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
-
-**Test management**
-
-![Azure Test Plans](https://img.shields.io/badge/Azure_Test_Plans-0078D7?style=flat-square)
-![Qase](https://img.shields.io/badge/Qase-4F46E5?style=flat-square)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+**Test management**<br />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="36" alt="Jira" title="Jira" />&nbsp;
+<img src="https://cdn.simpleicons.org/qase" height="36" alt="Qase" title="Qase" />&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="36" alt="Azure Test Plans" title="Azure Test Plans" />
