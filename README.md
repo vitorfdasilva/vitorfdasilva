@@ -3,30 +3,59 @@
 <p align="center"><i>From test to delivery.</i></p>
 
 <div align="center">
-  <a href="https://vitorsilva-dev.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://vitorsilva-dev.vercel.app/en" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/vitorfdasilva/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:vitoraugustovitor8@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://vitorsilva-dev.vercel.app/cv/Vitor-da-Silva-Resume-QA-EN.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-EN-2EA043?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume in English" /></a>
+  <a href="https://vitorsilva-dev.vercel.app/cv/Vitor-da-Silva-Curriculo-QA-PT-BR.pdf" target="_blank"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PT--BR-2EA043?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Currículo em português" /></a>
 </div>
 
 ## About me
 
-Quality Assurance Analyst with 3+ years in software quality. I automate tests, build CI/CD pipelines and ship code to production safely. I like turning manual processes into pipelines that run on their own.
+Quality Assurance Analyst with 3+ years in software quality, from intern to QA owner for a product team. I automate tests, build CI/CD pipelines and ship code to production safely. I like turning manual processes into pipelines that run on their own.
 
-- 💼 **QA Analyst at TOTVS**: QA owner for a product team, from requirements refinement to validation, regression and release follow-up
-- 🧪 **358 automated test cases** built from scratch with Playwright and Cypress
-- 🚀 **Deploy time cut by 92%**, from 3 hours to 15 minutes, with tag-based CI/CD pipelines for dev, staging and production
-- 🐞 **1,000+ bugs, errors and improvements** reported and tracked
-- 🎓 Degree in Systems Analysis and Development (UNIMAR), now doing a postgraduate degree in Software Engineering with Java and AI (UNIPDS)
+### Impact, in numbers
+
+| | |
+|---|---|
+| 🧪 **358** | automated test cases, starting from zero |
+| 🐞 **1,038** | bugs, errors and improvements reported |
+| 🚀 **−92%** | in deploy time, from 3 hours down to 15 minutes |
+| 📱 **8 → 15** | apps generated per day after automating the process |
+| ⚙️ **3** | environments with automated deploys: dev, staging and production |
+
+### Education
+
+- 🎓 **Systems Analysis and Development** (associate degree), Universidade de Marília (UNIMAR), Jan 2023 - Oct 2025
+- 📚 **Postgraduate Degree in Software Engineering with Java and AI**, UNIPDS, Sep 2026 - Sep 2027 (in progress)
+- 🧭 **Software Testing: Mentorship 2.0**, with Júlio de Lima
 
 <details>
 <summary><b>Experience</b></summary>
 
-| When | Role | Company |
-|---|---|---|
-| Feb 2026 – Present | QA Analyst | TOTVS |
-| Sep 2024 – Feb 2026 | QA Analyst | Stone |
-| Aug 2023 – Sep 2024 | QA Intern | Stone |
-| Mar 2023 – Sep 2024 | Android Release Intern | Stone |
+#### QA Analyst · TOTVS · Feb 2026 - Present
+
+- QA owner for a product team, from requirements refinement to validation, regression testing and release follow-up
+- Test scenarios, acceptance criteria and test cases for web, mobile, API, integration and internal systems
+- E2E automation with Playwright and Cypress (358 test cases built from scratch), APIs with Postman and Swagger, defects in Jira and runs in Qase
+- CI/CD pipelines with tag-based deploys to dev, staging and production (Azure DevOps and GitHub Actions): deploys from 3 hours to 15 minutes
+- Front-end and back-end deploys on AWS, including legacy projects, Android release support and on-call for critical incidents
+
+#### QA Analyst · Stone · Sep 2024 - Feb 2026
+
+- Planned and executed tests, validated features and analyzed the impact of deliveries
+- Logged and tracked more than 1,000 bug reports, errors and improvement requests
+- Test automation and continuous improvement of quality processes with cross-functional teams
+
+#### QA Intern · Stone · Aug 2023 - Sep 2024
+
+- Manual testing, logging issues and following up on fixes with the development team
+- Requirements analysis, test evidence documentation and first test automation projects
+
+#### Android Release Intern · Stone · Mar 2023 - Sep 2024
+
+- Published and managed apps on Google Play Console, handling version control and validation of publishing requirements
+- Monitored the delivery cycle, version traceability and production impact analysis
 
 </details>
 
